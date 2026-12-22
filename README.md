@@ -1,36 +1,36 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/kart-on-gece.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/kart-on-gunduz.svg">
-  <img src="assets/kart-on-gece.svg" alt="Ankara'dan selamlar: Yunus Emre Canoğlu. Kurumsal iş yazılımı; backend, masaüstü ve saha sistemleri." width="100%">
+  <source media="(prefers-color-scheme: dark)"  srcset="assets/kart-on-gece-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/kart-on-gunduz-v2.svg">
+  <img src="assets/kart-on-gece-v2.svg" alt="Ankara'dan selamlar: Yunus Emre Canoğlu. Kurumsal iş yazılımı; backend, masaüstü ve saha sistemleri." width="100%">
 </picture>
 
 <p align="center">
-  <sub>Küçük bir sır: GitHub temanı değiştir. Koyu temada Ankara'ya gece çöker, açık temada gün doğar.</sub>
+  <sub>Bu kart canlı: bir dakika bekle. Gün batar, pencereler yanar, Atakule'nin feneri döner, sonra yeniden sabah olur. Koyu temada geceden, açık temada gündüzden başlar.</sub>
 </p>
 
-<img src="assets/kart-arka.svg" alt="Kartpostalın arka yüzü. Merhaba, kurumsal iş yazılımı geliştiriyorum. Derdim demo değil; üretimde çalışan, bakımı yapılan, gerçek kullanıcısı olan sistemler. Yazdığım ERP bir mühendislik firmasında her gün on kadar istemciyle çalışıyor. Sunucusunu, ağını, yedeğini de ben kurdum. Yazılım yalnızca kodlanmaz, işletilir. Yunus." width="100%">
+<img src="assets/kart-arka-v2.svg" alt="Kartpostalın arka yüzü. Merhaba, kurumsal iş yazılımı geliştiriyorum. Derdim demo değil; üretimde çalışan, bakımı yapılan, gerçek kullanıcısı olan sistemler. Yazdığım ERP bir mühendislik firmasında her gün on kadar istemciyle çalışıyor. Sunucusunu, ağını, yedeğini de ben kurdum. Yazılım yalnızca kodlanmaz, işletilir. Yunus." width="100%">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yunuscngluu"><img src="assets/etiket-linkedin.svg" alt="LinkedIn: in/yunuscngluu" width="220"></a>
-  <a href="mailto:canogluy06@gmail.com"><img src="assets/etiket-eposta.svg" alt="E-posta gönder" width="220"></a>
-  <a href="https://github.com/canogluy06-byte?tab=repositories"><img src="assets/etiket-depolar.svg" alt="Tüm depolar" width="220"></a>
+  <a href="https://www.linkedin.com/in/yunuscngluu"><img src="assets/etiket-linkedin-v2.svg" alt="LinkedIn: in/yunuscngluu" width="220"></a>
+  <a href="mailto:canogluy06@gmail.com"><img src="assets/etiket-eposta-v2.svg" alt="E-posta gönder" width="220"></a>
+  <a href="https://github.com/canogluy06-byte?tab=repositories"><img src="assets/etiket-depolar-v2.svg" alt="Tüm depolar" width="220"></a>
 </p>
 
-<br/>
+<img src="assets/bant-v2.svg" alt="Teknolojiler: .NET 10, C#, Clean Architecture, PostgreSQL, REST API, WinForms, PWA, PHP 8, Unity, SQLite, JWT" width="100%">
 
 ## Pul koleksiyonu
 
 Her pul bir depo. Tıkla, zarfı aç.
 
 <p align="center">
-  <a href="https://github.com/canogluy06-byte/dotnet-erp-clean-architecture"><img src="assets/pul-erp.svg" alt="ERP Suite: .NET 10, Clean Architecture, PostgreSQL, PWA" width="190"></a>
-  <a href="https://github.com/canogluy06-byte/Ordinaryunus"><img src="assets/pul-ordinaryunus.svg" alt="Ordinaryunus: C#, WinForms, WebView2" width="190"></a>
-  <a href="https://github.com/canogluy06-byte/winforms-finance-tracker"><img src="assets/pul-finans.svg" alt="Finans Takip: .NET 8, WinForms, SQLite" width="190"></a>
-  <a href="https://github.com/canogluy06-byte/unity-idle-music-game"><img src="assets/pul-muzik.svg" alt="Idle Music Game: Unity, C#, çalışma zamanında kurulan arayüz" width="190"></a>
-  <a href="https://github.com/canogluy06-byte/php-blog-cms"><img src="assets/pul-blog.svg" alt="Flat-File Blog: PHP, JSON, veritabanısız" width="190"></a>
-  <a href="https://github.com/canogluy06-byte/csharp-stock-inventory"><img src="assets/pul-stok.svg" alt="Stok ve Ön Muhasebe: C#, tek dosya" width="190"></a>
-  <a href="https://github.com/canogluy06-byte/job-application-tracker"><img src="assets/pul-belge.svg" alt="Belge Üretimi: Node.js, JSON'dan Word belgesi" width="190"></a>
-  <a href="https://github.com/canogluy06-byte/php-corporate-website"><img src="assets/pul-web.svg" alt="Kurumsal Web Sitesi: PHP, JavaScript, yönetim paneli" width="190"></a>
+  <a href="https://github.com/canogluy06-byte/dotnet-erp-clean-architecture"><img src="assets/pul-erp-v2.svg" alt="ERP Suite: .NET 10, Clean Architecture, PostgreSQL, PWA" width="190"></a>
+  <a href="https://github.com/canogluy06-byte/Ordinaryunus"><img src="assets/pul-ordinaryunus-v2.svg" alt="Ordinaryunus: C#, WinForms, WebView2" width="190"></a>
+  <a href="https://github.com/canogluy06-byte/winforms-finance-tracker"><img src="assets/pul-finans-v2.svg" alt="Finans Takip: .NET 8, WinForms, SQLite" width="190"></a>
+  <a href="https://github.com/canogluy06-byte/unity-idle-music-game"><img src="assets/pul-muzik-v2.svg" alt="Idle Music Game: Unity, C#, çalışma zamanında kurulan arayüz" width="190"></a>
+  <a href="https://github.com/canogluy06-byte/php-blog-cms"><img src="assets/pul-blog-v2.svg" alt="Flat-File Blog: PHP, JSON, veritabanısız" width="190"></a>
+  <a href="https://github.com/canogluy06-byte/csharp-stock-inventory"><img src="assets/pul-stok-v2.svg" alt="Stok ve Ön Muhasebe: C#, tek dosya" width="190"></a>
+  <a href="https://github.com/canogluy06-byte/job-application-tracker"><img src="assets/pul-belge-v2.svg" alt="Belge Üretimi: Node.js, JSON'dan Word belgesi" width="190"></a>
+  <a href="https://github.com/canogluy06-byte/php-corporate-website"><img src="assets/pul-web-v2.svg" alt="Kurumsal Web Sitesi: PHP, JavaScript, yönetim paneli" width="190"></a>
 </p>
 
 | Pul | Ne işe yarar |

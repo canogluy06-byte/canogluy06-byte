@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="300" viewBox="0 0 240 300"
-     role="img" aria-label="Pul 04: Idle Music Game. Unity · C# · runtime UI">
+     role="img" aria-label="Pul 01: ERP Suite. .NET 10 · PostgreSQL · PWA">
   <defs>
     <filter id="doku" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11"/>
@@ -12,29 +12,59 @@
     <filter id="golge-kucuk" x="-15%" y="-15%" width="130%" height="130%">
       <feGaussianBlur stdDeviation="3.4"/>
     </filter>
+    <style>
+    .sal{animation:sal 7s ease-in-out infinite}
+    .pari{animation:pari 6.5s ease-in-out infinite}
+    .zip{animation:zip 2.8s ease-in-out infinite}
+    .nabiz{animation:nabiz 2.25s ease-in-out infinite}
+    .halka{animation:halka 2.2s ease-out infinite}
+    .akis{animation:akis 1.4s linear infinite}
+    .goz{animation:goz 1.1s steps(1,end) infinite}
+    .dus{animation:dus 4.4s cubic-bezier(.3,1.5,.5,1) infinite}
+    .it{animation:it 1.3s ease-in-out infinite}
+    .ciz{animation:ciz 4.2s ease-in-out infinite}
+    .p1{animation:pir 3s ease-in-out infinite}
+    @keyframes sal{0%,100%{transform:rotate(-1.1deg)}50%{transform:rotate(1.1deg)}}
+    @keyframes pari{0%,58%{transform:translateX(0)}100%{transform:translateX(340px)}}
+    @keyframes zip{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes nabiz{0%,100%{transform:scale(1)}50%{transform:scale(1.4)}}
+    @keyframes halka{0%{transform:scale(.7);opacity:.95}100%{transform:scale(2.6);opacity:0}}
+    @keyframes akis{to{stroke-dashoffset:-16}}
+    @keyframes goz{50%{opacity:0}}
+    @keyframes dus{0%,10%{transform:translateY(-30px);opacity:0}28%,100%{transform:translateY(0);opacity:1}}
+    @keyframes it{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+    @keyframes ciz{0%{stroke-dashoffset:1}30%,100%{stroke-dashoffset:0}}
+    @keyframes pir{0%,100%{opacity:1}50%{opacity:.35}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
     <mask id="kenar"><rect x="12" y="12" width="216" height="272" fill="#fff"/><g fill="#000"><circle cx="19.71" cy="12" r="5"/><circle cx="19.71" cy="284" r="5"/><circle cx="35.14" cy="12" r="5"/><circle cx="35.14" cy="284" r="5"/><circle cx="50.57" cy="12" r="5"/><circle cx="50.57" cy="284" r="5"/><circle cx="66" cy="12" r="5"/><circle cx="66" cy="284" r="5"/><circle cx="81.43" cy="12" r="5"/><circle cx="81.43" cy="284" r="5"/><circle cx="96.86" cy="12" r="5"/><circle cx="96.86" cy="284" r="5"/><circle cx="112.29" cy="12" r="5"/><circle cx="112.29" cy="284" r="5"/><circle cx="127.71" cy="12" r="5"/><circle cx="127.71" cy="284" r="5"/><circle cx="143.14" cy="12" r="5"/><circle cx="143.14" cy="284" r="5"/><circle cx="158.57" cy="12" r="5"/><circle cx="158.57" cy="284" r="5"/><circle cx="174" cy="12" r="5"/><circle cx="174" cy="284" r="5"/><circle cx="189.43" cy="12" r="5"/><circle cx="189.43" cy="284" r="5"/><circle cx="204.86" cy="12" r="5"/><circle cx="204.86" cy="284" r="5"/><circle cx="220.29" cy="12" r="5"/><circle cx="220.29" cy="284" r="5"/><circle cx="12" cy="19.56" r="5"/><circle cx="228" cy="19.56" r="5"/><circle cx="12" cy="34.67" r="5"/><circle cx="228" cy="34.67" r="5"/><circle cx="12" cy="49.78" r="5"/><circle cx="228" cy="49.78" r="5"/><circle cx="12" cy="64.89" r="5"/><circle cx="228" cy="64.89" r="5"/><circle cx="12" cy="80" r="5"/><circle cx="228" cy="80" r="5"/><circle cx="12" cy="95.11" r="5"/><circle cx="228" cy="95.11" r="5"/><circle cx="12" cy="110.22" r="5"/><circle cx="228" cy="110.22" r="5"/><circle cx="12" cy="125.33" r="5"/><circle cx="228" cy="125.33" r="5"/><circle cx="12" cy="140.44" r="5"/><circle cx="228" cy="140.44" r="5"/><circle cx="12" cy="155.56" r="5"/><circle cx="228" cy="155.56" r="5"/><circle cx="12" cy="170.67" r="5"/><circle cx="228" cy="170.67" r="5"/><circle cx="12" cy="185.78" r="5"/><circle cx="228" cy="185.78" r="5"/><circle cx="12" cy="200.89" r="5"/><circle cx="228" cy="200.89" r="5"/><circle cx="12" cy="216" r="5"/><circle cx="228" cy="216" r="5"/><circle cx="12" cy="231.11" r="5"/><circle cx="228" cy="231.11" r="5"/><circle cx="12" cy="246.22" r="5"/><circle cx="228" cy="246.22" r="5"/><circle cx="12" cy="261.33" r="5"/><circle cx="228" cy="261.33" r="5"/><circle cx="12" cy="276.44" r="5"/><circle cx="228" cy="276.44" r="5"/></g></mask>
     <radialGradient id="isik" cx="0.28" cy="0.2" r="0.9">
       <stop offset="0" stop-color="#fff" stop-opacity="0.2"/><stop offset="1" stop-color="#000" stop-opacity="0.16"/>
     </radialGradient>
+    <clipPath id="panel"><rect x="28" y="28" width="184" height="144"/></clipPath>
   </defs>
-  <g transform="translate(120 150) rotate(1.8) scale(0.94) translate(-120 -150)">
+  <g transform="translate(120 150) rotate(-1.6) scale(0.94)"><g class="sal" style="animation-delay:-1.7s"><g transform="translate(-120 -150)">
     <rect x="14" y="17" width="216" height="272" fill="#000" opacity="0.34" filter="url(#golge-kucuk)"/>
     <g mask="url(#kenar)">
       <rect x="12" y="12" width="216" height="272" fill="#FBF6E6"/>
-      <rect x="28" y="28" width="184" height="144" fill="#B24A3A"/>
+      <rect x="28" y="28" width="184" height="144" fill="#2E3A78"/>
       <rect x="28" y="28" width="184" height="144" fill="url(#isik)"/>
       <rect x="33.5" y="33.5" width="173" height="133" fill="none" stroke="#F8F0DA" stroke-opacity="0.5"/>
-      <text x="41" y="51" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" fill="#F8F0DA" letter-spacing="1.4" opacity="0.9">№ 04</text>
+      <text x="41" y="51" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" fill="#F8F0DA" letter-spacing="1.4" opacity="0.9">NO 01</text>
       <text x="199" y="52" font-family="Georgia, Cambria, Times New Roman, DejaVu Serif, serif" font-weight="700" font-size="13.5" fill="#F8F0DA"
-            text-anchor="end">Unity</text>
-      <g fill="none" stroke="#F8F0DA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="98" cy="130" rx="11" ry="8" fill="#F8F0DA" transform="rotate(-18 98 130)"/><ellipse cx="146" cy="120" rx="11" ry="8" fill="#F8F0DA" transform="rotate(-18 146 120)"/><path d="M108 128 V72 L156 62 V118"/><path d="M108 72 L156 62 V74 L108 84 Z" fill="#F8F0DA"/></g>
+            text-anchor="end">.NET</text>
+      <g fill="none" stroke="#F8F0DA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><g class="zip" style="animation-delay:-0.7s"><path d="M120 105 L172 122 L120 139 L68 122 Z"/></g><g class="zip" style="animation-delay:-0.35s"><path d="M120 84 L172 101 L120 118 L68 101 Z"/></g><g class="zip" style="animation-delay:0s"><path d="M120 63 L172 80 L120 97 L68 80 Z" fill="#F8F0DA" fill-opacity="0.28"/></g></g>
+      <g clip-path="url(#panel)"><path class="pari" style="animation-delay:-1.53s"
+         d="M-96 172 L-58 28 L-22 28 L-60 172 Z" fill="#fff" opacity="0.2"/></g>
       <text x="120" y="202" font-family="Georgia, Cambria, Times New Roman, DejaVu Serif, serif" font-weight="700" font-size="19" fill="#2B2A33"
-            text-anchor="middle">Idle Music Game</text>
-      <text x="120" y="223" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.6" fill="#6F6652" text-anchor="middle">Unity · C# · runtime UI</text>
+            text-anchor="middle">ERP Suite</text>
+      <text x="120" y="223" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.6" fill="#6F6652" text-anchor="middle">.NET 10 · PostgreSQL · PWA</text>
       <path d="M44 240 H196" stroke="#6F6652" stroke-width="0.8" opacity="0.5"/>
-      <text x="120" y="261" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="9.6" fill="#B24A3A" letter-spacing="2.2"
-            text-anchor="middle" font-weight="700">DEPOYU AÇ →</text>
+      <text x="107" y="261" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="9.6" fill="#2E3A78" letter-spacing="2.2"
+            text-anchor="middle" font-weight="700">DEPOYU AÇ</text>
+      <g class="it"><path d="M150 257.5 H162 M158 253.5 L162.5 257.5 L158 261.5" stroke="#2E3A78" stroke-width="1.6"
+            fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
       <rect x="12" y="12" width="216" height="272" fill="#fff" filter="url(#doku)"/>
     </g>
-  </g>
+  </g></g></g>
 </svg>
