@@ -497,13 +497,14 @@ def _ikon(ad):
 
 # (dosya adı, sıra, başlık, teknoloji satırı, köşe yazısı, renk, simge, eğim)
 PULLAR = [
-    ("erp",    "01", "ERP Suite",        ".NET 10 · PostgreSQL · PWA", ".NET",  "#2E3A78", "katman", -1.6),
-    ("finans", "02", "Finans Takip",     ".NET 8 · WinForms · SQLite", ".NET",  "#2C6A50", "takvim",  1.3),
-    ("muzik",  "03", "Idle Music Game",  "Unity · C# · runtime UI",    "Unity", "#B24A3A", "nota",   -0.8),
-    ("blog",   "04", "Flat-File Blog",   "PHP · JSON · veritabanısız", "PHP",   "#B5832A", "yazi",    1.8),
-    ("stok",   "05", "Stok &amp; Muhasebe", "C# · tek dosya, 500 satır", "C#",  "#2A6C7C", "koli",    1.1),
-    ("belge",  "06", "Belge Üretimi",    "Node.js · JSON → Word",      "JS",    "#465C8C", "belge",  -1.4),
-    ("web",    "07", "Kurumsal Web",     "PHP · JS · yönetim paneli",  "PHP",   "#B0602E", "web",     0.7),
+    ("erp",          "01", "ERP Suite",        ".NET 10 · PostgreSQL · PWA", ".NET",  "#2E3A78", "katman", -1.6),
+    ("ordinaryunus", "02", "Ordinaryunus",     "C# · WinForms · WebView2",   "C#",    "#6A3B78", "ag",      1.3),
+    ("finans",       "03", "Finans Takip",     ".NET 8 · WinForms · SQLite", ".NET",  "#2C6A50", "takvim", -0.8),
+    ("muzik",        "04", "Idle Music Game",  "Unity · C# · runtime UI",    "Unity", "#B24A3A", "nota",    1.8),
+    ("blog",         "05", "Flat-File Blog",   "PHP · JSON · veritabanısız", "PHP",   "#B5832A", "yazi",    1.1),
+    ("stok",         "06", "Stok &amp; Muhasebe", "C# · tek dosya, 500 satır", "C#",  "#2A6C7C", "koli",   -1.4),
+    ("belge",        "07", "Belge Üretimi",    "Node.js · JSON → Word",      "JS",    "#465C8C", "belge",   0.7),
+    ("web",          "08", "Kurumsal Web",     "PHP · JS · yönetim paneli",  "PHP",   "#B0602E", "web",    -1.9),
 ]
 
 
@@ -588,4 +589,4 @@ if __name__ == "__main__":
         yaz(f"pul-{dosya}.svg", pul(sira, baslik, teknoloji, kose, renk, simge, egim))
     for dosya, baslik, alt, renk in ETIKETLER:
         yaz(f"etiket-{dosya}.svg", etiket(baslik, alt, renk))
-    print("\nKartpostal hazır: 2 ön yüz, 1 arka yüz, 7 pul, 3 etiket")
+    print("\nKartpostal hazır: 2 ön yüz, 1 arka yüz, 8 pul, 3 etiket")
