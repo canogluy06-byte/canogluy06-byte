@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """
-GitHub profil varliklari uretici.
+GitHub profil varliklari uretici: yetkinlik matrisi ve mimari semasi.
+(Kartpostal on yuzu, arka yuzu ve pullar icin: kartpostal.py)
 
 Tek kaynak -> iki tema (koyu/acik). Dis font/servis/istek YOK.
 
@@ -80,87 +81,23 @@ def defs(t):
       <stop offset="100%" stop-color="{t['amb']}" stop-opacity="0"/></radialGradient>'''
 
 
-# ═════════════════════════════════ HERO ═════════════════════════════════
-def hero(t):
-    W, H = 1200, 330
-    METRICS = [("ÜRETİMDEKİ SİSTEM", "9"), ("GÜNLÜK İSTEMCİ", "~10"), ("REST UÇ NOKTASI", "20")]
-    rows = ""
-    for i, (lab, val) in enumerate(METRICS):
-        y = 84 + i * 42
-        rows += f'''
-      <g class="rev" style="animation-delay:{0.5 + i*0.1:.2f}s">
-        <text x="22" y="{y}" font-family="{SANS}" font-size="11" fill="{t['txt2']}" letter-spacing="1.4">{lab}</text>
-        <text x="242" y="{y + 1}" font-family="{MONO}" font-size="19" font-weight="600"
-              fill="{t['txt0']}" text-anchor="end">{val}</text>
-        <line x1="22" y1="{y + 14}" x2="242" y2="{y + 14}" stroke="{t['rule']}" stroke-width="1"/>
-      </g>'''
-
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"
-     role="img" aria-label="Yunus Emre Canoğlu — Kurumsal iş yazılımı, backend ve masaüstü sistemleri">
-  <defs>{defs(t)}<clipPath id="fr"><rect width="{W}" height="{H}" rx="12"/></clipPath></defs>
-  <g clip-path="url(#fr)">
-    <rect width="{W}" height="{H}" fill="{t['bg0']}"/>
-    <rect width="{W}" height="{H}" fill="url(#grid)" mask="url(#gm)"/>
-    <ellipse cx="110" cy="20" rx="520" ry="330" fill="url(#gV)"/>
-    <ellipse cx="1130" cy="330" rx="430" ry="270" fill="url(#gA)"/>
-    <rect class="sweep" x="0" y="0" width="520" height="{H}" fill="url(#sw)"/>
-    <rect x="0" y="0" width="{W}" height="2.5" fill="url(#edge)"/>
-
-    <text class="rev" x="76" y="74" font-family="{MONO}" font-size="11.5" fill="{t['txt2']}"
-          letter-spacing="3.4">YAZILIM MÜHENDİSLİĞİ &#160;·&#160; ANKARA, TÜRKİYE</text>
-
-    <text class="rev" style="animation-delay:.08s" x="74" y="144" font-family="{SANS}"
-          font-size="52" font-weight="700" fill="{t['txt0']}" letter-spacing="-0.3">YUNUS EMRE CANOĞLU</text>
-
-    <rect class="draw" style="--w:286px" x="76" y="164" width="286" height="2.5" rx="1.25" fill="url(#edge)"/>
-
-    <text class="rev" style="animation-delay:.16s" x="76" y="204" font-family="{SANS}" font-size="18"
-          font-weight="600" fill="{t['txt1']}" letter-spacing="1.6">Kurumsal iş yazılımı &#160;·&#160; Backend, masaüstü ve saha sistemleri</text>
-
-    <text class="rev" style="animation-delay:.24s" x="76" y="248" font-family="{MONO}" font-size="14" letter-spacing="0.3">
-      <tspan fill="{t['vio']}">.NET 10</tspan><tspan fill="{t['txt2']}">  /  </tspan><tspan
-       fill="{t['txt1']}">Clean Architecture</tspan><tspan fill="{t['txt2']}">  /  </tspan><tspan
-       fill="{t['amb']}">PostgreSQL</tspan><tspan fill="{t['txt2']}">  /  </tspan><tspan
-       fill="{t['txt1']}">PHP 8</tspan><tspan fill="{t['txt2']}">  /  </tspan><tspan fill="{t['vio']}">Unity</tspan>
-    </text>
-
-    <g transform="translate(76,286)"><g class="rev" style="animation-delay:.32s">
-      <circle class="blink" cx="5" cy="-4" r="4.5" fill="{t['grn']}"/>
-      <text x="20" y="0" font-family="{MONO}" font-size="12" fill="{t['txt2']}" letter-spacing="1.5">
-        SAHADA ÇALIŞAN SİSTEMLER &#160;—&#160; PROTOTİP DEĞİL</text>
-    </g></g>
-
-    <g transform="translate(872,60)"><g class="rev" style="animation-delay:.4s">
-      <rect x="0" y="0" width="264" height="212" rx="10" fill="{t['bg1']}" stroke="{t['stroke']}" stroke-width="1"/>
-      <rect x="0" y="0" width="264" height="2" rx="1" fill="url(#edge)" opacity="0.9"/>
-      <text x="22" y="38" font-family="{MONO}" font-size="10.5" fill="{t['txt2']}" letter-spacing="2.4">ÖLÇÜMLER</text>
-      <line x1="22" y1="52" x2="242" y2="52" stroke="{t['rule']}" stroke-width="1"/>
-      {rows}
-    </g></g>
-
-    <rect x="0" y="{H-2}" width="{W}" height="2" fill="url(#edge)" opacity="0.45"/>
-  </g>
-</svg>
-'''
-
-
 # ═══════════════════════════ YETKİNLİK MATRİSİ ═══════════════════════════
 CAPS = [
-    ("Backend &amp; REST API",          [1, 1, 0, 1, 0, 0]),
-    ("Katmanlı mimari (Clean Arch.)",   [1, 0, 1, 0, 0, 0]),
-    ("Kimlik doğrulama &amp; yetki",    [1, 1, 0, 1, 0, 0]),
-    ("İlişkisel veri &amp; şema",       [1, 1, 1, 0, 0, 0]),
-    ("Masaüstü arayüz (custom paint)",  [1, 0, 1, 0, 0, 1]),
-    ("Web frontend",                    [1, 1, 0, 1, 0, 0]),
-    ("PWA / mobil paketleme",           [1, 1, 0, 0, 0, 0]),
-    ("Dosya tabanlı depolama",          [0, 0, 0, 1, 1, 1]),
-    ("Dağıtım &amp; operasyon",         [1, 1, 1, 1, 0, 0]),
+    ("Backend &amp; REST API",          [1, 0, 1, 0, 0]),
+    ("Katmanlı mimari (Clean Arch.)",   [1, 1, 0, 0, 0]),
+    ("Kimlik doğrulama &amp; yetki",    [1, 0, 1, 0, 0]),
+    ("İlişkisel veri &amp; şema",       [1, 1, 0, 0, 0]),
+    ("Masaüstü arayüz (custom paint)",  [1, 1, 0, 0, 1]),
+    ("Web frontend",                    [1, 0, 1, 0, 0]),
+    ("PWA / mobil paketleme",           [1, 0, 0, 0, 0]),
+    ("Dosya tabanlı depolama",          [0, 0, 1, 1, 1]),
+    ("Dağıtım &amp; operasyon",         [1, 1, 1, 0, 0]),
 ]
-SYSTEMS_H = ["ERP", "CİVARİ", "FİNANS", "BLOG", "UNITY", "STOK"]
+SYSTEMS_H = ["ERP", "FİNANS", "BLOG", "UNITY", "STOK"]
 
 
 def matrix(t):
-    W, top, rowH, colX0, gap = 1200, 108, 40, 700, 80
+    W, top, rowH, colX0, gap = 1200, 108, 40, 760, 84
     H = top + len(CAPS) * rowH + 46
 
     head = "".join(
@@ -272,9 +209,13 @@ def systems(t):
 
 
 if __name__ == "__main__":
-    for name, fn in (("hero", hero), ("matrix", matrix), ("systems", systems)):
-        for sfx, tok in (("dark", DARK), ("light", LIGHT)):
-            p = os.path.join(OUT, f"profile-{name}-{sfx}.svg")
-            open(p, "w", encoding="utf-8", newline="\n").write(fn(tok))
-            print(f"  profile-{name}-{sfx}.svg  {os.path.getsize(p)//1024} KB")
-    print("\n6 varlik uretildi — taban durum gorunur, animasyon yalnizca ekler")
+    # Matrisin dosya adı, içerik değiştiğinde değişir: GitHub'ın /raw/ ucu eski
+    # dosyayı önbellekte tutar. Ön yüz, arka yüz ve pullar kartpostal.py'dedir.
+    ciktilar = (("yetkinlik-koyu.svg", matrix, DARK), ("yetkinlik-acik.svg", matrix, LIGHT),
+                ("profile-systems-dark.svg", systems, DARK), ("profile-systems-light.svg", systems, LIGHT))
+    for ad, fn, tok in ciktilar:
+        yol = os.path.join(OUT, ad)
+        with open(yol, "w", encoding="utf-8", newline="\n") as f:
+            f.write(fn(tok))
+        print(f"  {ad}  {os.path.getsize(yol)//1024} KB")
+    print("\n4 varlik uretildi - taban durum gorunur, animasyon yalnizca ekler")

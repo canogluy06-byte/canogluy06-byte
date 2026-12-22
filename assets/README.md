@@ -1,40 +1,49 @@
 # Profil tasarım varlıkları
 
-Bu klasördeki altı SVG **elle yazılmış ve üretilmiştir** — hiçbir üçüncü parti
-görsel servisine bağımlı değildir.
+Profil sayfası bir **kartpostal** gibi kurulmuştur. Bu klasördeki bütün SVG'ler
+elle yazılmış ve koddan üretilmiştir; hiçbir üçüncü parti görsel servisine,
+dış yazı tipine ya da dış isteğe bağımlı değildir.
 
 ```bash
-python assets/generate.py
+python assets/kartpostal.py   # ön yüz, arka yüz, pullar, etiketler
+python assets/generate.py     # yetkinlik matrisi ve mimari şeması
 ```
-
-`generate.py` tek bir jeton kümesinden (renk, tipografi, ızgara) hem koyu hem
-açık tema varyantını üretir. README bunları `<picture>` ile ziyaretçinin
-sistem temasına göre servis eder.
 
 | Dosya | İçerik |
 |---|---|
-| `profile-hero-*.svg` | Başlık — isim, ünvan, teknoloji satırı, ölçüm paneli |
-| `profile-matrix-*.svg` | Yetkinlik × sistem kanıt matrisi |
+| `kart-on-gece.svg`, `kart-on-gunduz.svg` | Kartpostalın ön yüzü: Ankara silueti. Koyu temada gece, açık temada gündüz |
+| `kart-arka.svg` | Arka yüz: uçak postası kenarı, mesaj, pul, posta damgası, adres satırları |
+| `pul-*.svg` | Her depo için bir pul (README'de depoya bağlanır) |
+| `etiket-*.svg` | İletişim için bavul etiketleri |
+| `yetkinlik-*.svg` | Yetkinlik × sistem kanıt matrisi |
 | `profile-systems-*.svg` | Tek API / üç istemci mimari şeması |
+
+Yeni bir depo eklemek için `kartpostal.py` içindeki `PULLAR` listesine bir satır
+eklemek ve README'ye bağlantısını koymak yeter.
 
 ## Tasarım kuralları
 
 Bunlar keyfi tercih değil, bu varlıklar geliştirilirken **canlıda karşılaşılıp
-teşhis edilen** üç kısıttır.
+teşhis edilen** kısıtlardır.
 
-**Görünürlük animasyona bağlanmaz.** CSS `animation-fill-mode: forwards`
-kullanır, `both` değil. `both`, gecikme süresince ögeyi `from` durumunda
-(`opacity: 0`) tutar; animasyon hiç ilerlemezse — indirgenmiş hareket tercihi,
-statik önizleme, eski render — içerik **kalıcı olarak görünmez** kalır.
-`forwards` ile gecikme boyunca ögenin normal, görünür stili geçerlidir.
-`prefers-reduced-motion` ayrıca onurlandırılır.
+**Görünürlük animasyona bağlanmaz.** Kartın taban hâli eksiksizdir; yıldızların
+kırpışması, vinç yükünün sallanması, bulutların süzülmesi yalnızca süstür.
+Animasyon hiç çalışmasa da (indirgenmiş hareket tercihi, statik önizleme, eski
+render) hiçbir bilgi kaybolmaz. `prefers-reduced-motion` ayrıca onurlandırılır.
 
 **Aynı ögede CSS `transform` ile SVG `transform` özniteliği kullanılmaz.**
 CSS özelliği sunum özniteliğini ezer: `transform: none` ile biten bir animasyon,
 `transform="translate(...)"` taşıyan bir `<g>`'yi orijine düşürür. Bu yüzden
 konumlandırma dış `<g>`'de, animasyon iç `<g>`'de durur.
 
+**Yazı genişliği yazı tipine bırakılmaz.** Dış yazı tipi yüklenmediği için kart
+her sistemde o sistemin serif yazı tipiyle çizilir. Taşma riski olan satırlarda
+(`textLength`) genişlik sabitlenir; böylece isim her yerde aynı yeri kaplar.
+
+**Rastgelelik sabit tohumludur.** Binalar, pencereler ve yıldızlar rastgele
+dizilir ama tohum sabittir; üretici her çalıştığında aynı dosya çıkar ve
+depoda gereksiz fark oluşmaz.
+
 **Dosya adı sabit kalıp içerik değişirse GitHub'ın `/raw/` uç noktası eski
 sürümü servis etmeye devam edebilir.** `?v=` sorgu parametresi bu önbelleği
-kırmaz — `raw.githubusercontent.com` güncel içeriği verirken profil sayfası
-eskisini göstermeye devam eder. Böyle bir durumda dosya adını değiştirin.
+kırmaz. Böyle bir durumda dosya adını değiştirin.
