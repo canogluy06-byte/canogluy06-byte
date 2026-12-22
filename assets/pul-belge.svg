@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="300" viewBox="0 0 240 300"
-     role="img" aria-label="Pul 07: Belge Üretimi. Node.js · JSON → Word">
+     role="img" aria-label="Pul 06: Belge Üretimi. Node.js · JSON → Word">
   <defs>
     <filter id="doku" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11"/>
@@ -17,14 +17,14 @@
       <stop offset="0" stop-color="#fff" stop-opacity="0.2"/><stop offset="1" stop-color="#000" stop-opacity="0.16"/>
     </radialGradient>
   </defs>
-  <g transform="translate(120 150) rotate(0.7) scale(0.94) translate(-120 -150)">
+  <g transform="translate(120 150) rotate(-1.4) scale(0.94) translate(-120 -150)">
     <rect x="14" y="17" width="216" height="272" fill="#000" opacity="0.34" filter="url(#golge-kucuk)"/>
     <g mask="url(#kenar)">
       <rect x="12" y="12" width="216" height="272" fill="#FBF6E6"/>
       <rect x="28" y="28" width="184" height="144" fill="#465C8C"/>
       <rect x="28" y="28" width="184" height="144" fill="url(#isik)"/>
       <rect x="33.5" y="33.5" width="173" height="133" fill="none" stroke="#F8F0DA" stroke-opacity="0.5"/>
-      <text x="41" y="51" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" fill="#F8F0DA" letter-spacing="1.4" opacity="0.9">№ 07</text>
+      <text x="41" y="51" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" fill="#F8F0DA" letter-spacing="1.4" opacity="0.9">№ 06</text>
       <text x="199" y="52" font-family="Georgia, Cambria, Times New Roman, DejaVu Serif, serif" font-weight="700" font-size="13.5" fill="#F8F0DA"
             text-anchor="end">JS</text>
       <g fill="none" stroke="#F8F0DA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><text x="84" y="113" font-family="Georgia, Cambria, Times New Roman, DejaVu Serif, serif" font-weight="700" font-size="38" fill="#F8F0DA" stroke="none" text-anchor="middle">{ }</text><path d="M112 100 H134 M127 93 L135 100 L127 107"/><path d="M144 70 H166 L178 82 V130 H144 Z"/><path d="M152 96 H170 M152 108 H170 M152 120 H164" stroke-width="2"/></g>

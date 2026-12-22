@@ -24,7 +24,6 @@ Her pul bir depo. Tıkla, zarfı aç.
 
 <p align="center">
   <a href="https://github.com/canogluy06-byte/dotnet-erp-clean-architecture"><img src="assets/pul-erp.svg" alt="ERP Suite: .NET 10, Clean Architecture, PostgreSQL, PWA" width="190"></a>
-  <a href="https://github.com/canogluy06-byte/Ordinaryunus"><img src="assets/pul-ordinaryunus.svg" alt="Ordinaryunus: C#, WinForms, WebView2" width="190"></a>
   <a href="https://github.com/canogluy06-byte/winforms-finance-tracker"><img src="assets/pul-finans.svg" alt="Finans Takip: .NET 8, WinForms, SQLite" width="190"></a>
   <a href="https://github.com/canogluy06-byte/unity-idle-music-game"><img src="assets/pul-muzik.svg" alt="Idle Music Game: Unity, C#, çalışma zamanında kurulan arayüz" width="190"></a>
   <a href="https://github.com/canogluy06-byte/php-blog-cms"><img src="assets/pul-blog.svg" alt="Flat-File Blog: PHP, JSON, veritabanısız" width="190"></a>
@@ -36,7 +35,6 @@ Her pul bir depo. Tıkla, zarfı aç.
 | Pul | Ne işe yarar |
 |:--|:--|
 | **[ERP Suite](https://github.com/canogluy06-byte/dotnet-erp-clean-architecture)** | Şantiye yönetimi için uçtan uca kurumsal sistem. Tek API üç istemciyi besler: REST servis, WinForms masaüstü ve kurulabilir PWA. Puantaj, hakediş, malzeme talep onayı, depo, rol bazlı yetki. |
-| **[Ordinaryunus](https://github.com/canogluy06-byte/Ordinaryunus)** | Yapay zekâ ekibini ve Obsidian ikinci beynini tek ekrandan yöneten şifreli Windows uygulaması: onay kapısı, kaldığı yerden devam eden işler, beyin haritası. |
 | **[Finans Takip](https://github.com/canogluy06-byte/winforms-finance-tracker)** | Çek ve senet vade takvimi. Takvim hücreleri hazır kontrol değil, kendi `OnPaint` çizimleri. Arşiv, vade bildirimi, zamanlanmış otomatik yedek. |
 | **[Idle Music Game](https://github.com/canogluy06-byte/unity-idle-music-game)** | Unity idle oyun prototipi. Arayüzün tamamı çalışma zamanında C# ile kurulur; düzen kaynaktan birebir yeniden üretilir. |
 
